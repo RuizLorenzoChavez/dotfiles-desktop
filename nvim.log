@@ -1,0 +1,2 @@
+ERR 2026-12-30T09:37:19.531 ?.31       vim_mktempdir:3479: tempdir root has invalid permissions (40777): /tmp/nvim.rlc-admin
+ERR 2026-12-30T09:37:23.664 ?.30       vim_mktempdir:3479: tempdir root has invalid permissions (40777): /tmp/nvim.rlc-admin
