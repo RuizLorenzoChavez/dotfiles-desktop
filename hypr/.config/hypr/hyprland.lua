@@ -41,7 +41,8 @@ local menu        = "~/.config/rofi/launchers/type-1/launcher.sh"
 hl.on("hyprland.start", function()
     hl.exec_cmd(terminal)
     hl.exec_cmd("waybar")
-    hl.exec_cmd("awww-daemon && awww img ~/.config/hypr/desktop-wp.jpg")
+    hl.exec_cmd(
+    "awww-daemon & sleep 0.5 && awww img -o DP-3 ~/.config/hypr/wp-dp-01.jpeg && awww img -o HDMI-A-1 ~/.config/hypr/wp-dp-02.jpeg")
     hl.exec_cmd("swaync")
     hl.exec_cmd("nm-applet --indicator")
     hl.exec_cmd("wl-paste --type text --watch cliphist store")
