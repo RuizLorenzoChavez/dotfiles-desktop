@@ -1,0 +1,4 @@
+antigravity-cli
+yay
+yay-debug
+zsh-you-should-use
