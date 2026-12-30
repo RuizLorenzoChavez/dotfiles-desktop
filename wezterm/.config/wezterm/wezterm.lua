@@ -4,7 +4,10 @@ local act = wezterm.action
 local config = wezterm.config_builder()
 
 -- Setting font/text choices
-config.font = wezterm.font 'JetBrains Mono'
+config.font = wezterm.font_with_fallback({
+    "JetBrainsMono Nerd Font",
+    "Noto Color Emoji",
+})
 config.font_size = 12
 config.line_height = 1
 
